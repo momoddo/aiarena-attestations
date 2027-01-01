@@ -1,0 +1,153 @@
+{
+ "date": "2027-01-01",
+ "combined_sha256": "0b2f7c2b3791b2d81047bf6f1bf5098cd433514caf7ada49d6b99bb4d062f92a",
+ "files": {
+  "card_11": {
+   "sha256": "49a2725eda33295c8cd043dccd0662008e127d1c96bb21fa31a175b568b79fc7",
+   "bytes": 1157096,
+   "equity": 8574.22,
+   "n_trades": 134,
+   "last_bar_ms": 1798761600000
+  },
+  "card_12": {
+   "sha256": "43d61e275028223665d43b1c34fd383f68e3bf1ecba3412557350dbfa5c899b3",
+   "bytes": 2498366,
+   "equity": 4941.63,
+   "n_trades": 681,
+   "last_bar_ms": 1798761600000
+  },
+  "card_13": {
+   "sha256": "7e55aae7014566ea42b711a1f199a0ed87ec1dc83cb503ce5a48cd0d4faa8dc2",
+   "bytes": 1645300,
+   "equity": 6973.76,
+   "n_trades": 357,
+   "last_bar_ms": 1798761600000
+  },
+  "card_14": {
+   "sha256": "1ddcc4f771c40a9e3f0945c58d4b0ceed16a8808a74b75799a17a888a1a9bb88",
+   "bytes": 1946788,
+   "equity": 5657.41,
+   "n_trades": 454,
+   "last_bar_ms": 1798761600000
+  },
+  "card_15": {
+   "sha256": "69c97e9d06157d4ed3238c1270f89ec169bc14e0b1471740df464f9b9417aff4",
+   "bytes": 1348661,
+   "equity": 11590.87,
+   "n_trades": 222,
+   "last_bar_ms": 1798761600000
+  },
+  "card_16": {
+   "sha256": "b290b8172c87f4582a2e483f7fa290ab657fce0ce4b53389ff72b00239d7216f",
+   "bytes": 2408711,
+   "equity": 8524.03,
+   "n_trades": 659,
+   "last_bar_ms": 1798759800000
+  },
+  "card_17": {
+   "sha256": "f8d1aff0bf9b649272680e4ef29525941d76f36f6ec33b999f13b8144802bbb6",
+   "bytes": 1785365,
+   "equity": 5877.37,
+   "n_trades": 386,
+   "last_bar_ms": 1798759800000
+  },
+  "card_18": {
+   "sha256": "a299c75606b811b4b3f5cbd02ba2251578976fd19d641fc0b17dd88ee0163c69",
+   "bytes": 1471584,
+   "equity": 6792.75,
+   "n_trades": 267,
+   "last_bar_ms": 1798759800000
+  },
+  "card_19": {
+   "sha256": "87507f9ccb4a7324e4f00a763d5922f30777a0c1adb9d3b098dd1498c2219699",
+   "bytes": 1360704,
+   "equity": 9245.24,
+   "n_trades": 230,
+   "last_bar_ms": 1798759800000
+  },
+  "card_2": {
+   "sha256": "12fd151f2dab47b4445b4f18fa6433e41cce6fcce93378279c8f4f7915db5189",
+   "bytes": 1873810,
+   "equity": 6080.14,
+   "n_trades": 490,
+   "last_bar_ms": 1798761600000
+  },
+  "card_20": {
+   "sha256": "468a3e62899c675ae64f8dc7456efd23ac6d6cb32eb26fec631d6906faa210ba",
+   "bytes": 1879610,
+   "equity": 6383.73,
+   "n_trades": 412,
+   "last_bar_ms": 1798759800000
+  },
+  "card_21": {
+   "sha256": "aef86c86e62d27febc40534471b1d3a0a15390183e3adb7fb93ff9161764441c",
+   "bytes": 2881062,
+   "equity": 7977.48,
+   "n_trades": 796,
+   "last_bar_ms": 1798761000000
+  },
+  "card_22": {
+   "sha256": "9d3cad1797c28854d5016a6effdd5fe8431e107c7887444139c724fae872aa44",
+   "bytes": 1535863,
+   "equity": 7214.59,
+   "n_trades": 240,
+   "last_bar_ms": 1798759800000
+  },
+  "card_23": {
+   "error": "[Errno 2] No such file or directory: '/opt/aigu/brain/cards/23/paper.json'"
+  },
+  "card_24": {
+   "error": "[Errno 2] No such file or directory: '/opt/aigu/brain/cards/24/paper.json'"
+  },
+  "card_25": {
+   "sha256": "723a6979ee703eb25a7ea5293b82b794bc3247feb0e71dd89b755361805aff6f",
+   "bytes": 1145130,
+   "equity": 6414.33,
+   "n_trades": 187,
+   "last_bar_ms": 1798758000000
+  },
+  "card_26": {
+   "sha256": "4b387d00e19b6b42e5d8b95700a3862656fe434ad6a625cf2fb6bba52f11089f",
+   "bytes": 728040,
+   "equity": 10096.11,
+   "n_trades": 273,
+   "last_bar_ms": 1798758000000
+  },
+  "card_27": {
+   "sha256": "b5c03861098725127e2a3b6edd3957514b166ec67a089344812dee661c75b224",
+   "bytes": 1466601,
+   "equity": 7578.72,
+   "n_trades": 216,
+   "last_bar_ms": 1798759800000
+  },
+  "card_30": {
+   "sha256": "f884264d3ddcc65167c136c93190a8142db963af6fdb0a2732df3d267d03f02f",
+   "bytes": 703478,
+   "equity": 12291.13,
+   "n_trades": 27,
+   "last_bar_ms": 1798747200000
+  },
+  "card_39": {
+   "sha256": "9a2701ba8c4c19c58f7575eaec0b85a8019b4e08d888a27dff74826a324c8b14",
+   "bytes": 7429,
+   "equity": 10099.7,
+   "n_trades": 2,
+   "last_bar_ms": 1798675199999
+  },
+  "card_40": {
+   "sha256": "090330b0818a782e5a427c1eae08d921b817d6ac9ba55585dbd78077a5414888",
+   "bytes": 7414,
+   "equity": 9298.62,
+   "n_trades": 2,
+   "last_bar_ms": 1798675199999
+  },
+  "demo": {
+   "sha256": "de1a6568c4af07858e0064e285cbb55ab05dda184fe4b6c6b782325c6b49d327",
+   "bytes": 1799071,
+   "equity": 9358.85,
+   "n_trades": 344,
+   "last_bar_ms": 1798761600000
+  }
+ },
+ "scheme": "sha256(file_bytes); combined = sha256(json of name->sha256, sorted)"
+}
